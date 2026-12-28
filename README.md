@@ -1,0 +1,115 @@
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Tahreem Fatima, Senior Test Engineer: AI-powered testing, LLMs, AI agents and intelligent automation">
+</p>
+
+<p align="center">
+  <img alt="5+ years in Software Quality Engineering" src="https://img.shields.io/badge/Quality%20Engineering-5%2B%20years-22d3ee?style=flat-square&labelColor=0b1020">
+  <img alt="Focus: AI-powered testing" src="https://img.shields.io/badge/Focus-AI--powered%20testing-a78bfa?style=flat-square&labelColor=0b1020">
+  <img alt="Research interest: AI safety and alignment" src="https://img.shields.io/badge/Research%20interest-AI%20safety%20%26%20alignment-818cf8?style=flat-square&labelColor=0b1020">
+</p>
+
+## About me
+
+I'm a **Senior Test Engineer with 5+ years of experience in Software Quality Engineering**, working across manual testing, test automation and AI.
+
+I test AI-driven products, and I build tools that use AI to make testing faster. My public projects run language models locally to review screenshots and analyse performance results. The AI suggests, and a QA engineer verifies.
+
+## What I do
+
+| Area | Focus |
+| :-- | :-- |
+| 🧠 **AI and LLM quality** | Checking RAG answers for relevance, accuracy, grounding and citations, and testing guardrail compliance |
+| 🤖 **AI agents and intelligent automation** | AI-assisted QA tools, workflow automation and automated failure triage |
+| 🧪 **Manual testing** | Functional, integration, system, end-to-end, regression, acceptance, API and database testing |
+| ⚙️ **Test automation** | Regression suites in Playwright, Cypress and Selenium |
+| 📈 **Performance testing** | Smoke, load, stress and spike testing with k6, including thresholds and custom metrics |
+| ⛓️ **Blockchain testing** | Quality engineering for blockchain applications |
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [🔍 AI ScreenshotQA Automation](https://github.com/tahreemfatimaTF/AI-ScreenshotQA-Automation)
+
+Reviews application screenshots with a local vision model and reports possible UI, UX and accessibility issues, each with a severity and a recommendation.
+
+`Python` `Streamlit` `Ollama` `Gemma 3`
+
+</td>
+<td width="50%" valign="top">
+
+### [📈 AI K6 Performance Testing](https://github.com/tahreemfatimaTF/AI-K6-Performance-Testing)
+
+Runs k6 load, stress, spike and multi-scenario tests, then uses a local LLM to analyse the results and builds an HTML dashboard.
+
+`k6` `Node.js` `Ollama` `Gemma 3`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🎭 AI-Assisted Playwright QA](https://github.com/tahreemfatimaTF/playwright-automation)
+
+Covers 13 automated scenarios with page objects, data-driven tests and CI. A machine learning reporter sorts test failures by likely category.
+
+`JavaScript` `Playwright` `GitHub Actions` `Machine learning`
+
+</td>
+<td width="50%" valign="top">
+
+### [🛰️ Website Monitoring Bot](https://github.com/tahreemfatimaTF/website-monitoring-bot-n8n)
+
+Checks a website every five minutes and sends an email alert when it is down or responding slowly.
+
+`n8n` `JavaScript` `Workflow automation`
+
+</td>
+</tr>
+</table>
+
+## Technical stack
+
+<table>
+<tr>
+<td><b>AI and LLM</b></td>
+<td><img alt="Ollama" src="https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white"> <img alt="Gemma 3" src="https://img.shields.io/badge/Gemma%203-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"> <img alt="LangSmith" src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"> <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"></td>
+</tr>
+<tr>
+<td><b>Test automation</b></td>
+<td><img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"> <img alt="Cypress" src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white"> <img alt="Selenium" src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"></td>
+</tr>
+<tr>
+<td><b>Performance and API</b></td>
+<td><img alt="Grafana k6" src="https://img.shields.io/badge/Grafana%20k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white"> <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"> <img alt="Swagger" src="https://img.shields.io/badge/Swagger-5B8C1A?style=for-the-badge&logo=swagger&logoColor=white"> <img alt="Insomnia" src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white"></td>
+</tr>
+<tr>
+<td><b>Languages and runtime</b></td>
+<td><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white"></td>
+</tr>
+<tr>
+<td><b>Data</b></td>
+<td><img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-B71C1C?style=for-the-badge"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="DBeaver" src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white"></td>
+</tr>
+<tr>
+<td><b>Delivery</b></td>
+<td><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"> <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"> <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge"></td>
+</tr>
+</table>
+
+## Research interests
+
+- 🛡️ **AI safety:** how to test that AI systems behave reliably, including when inputs are unexpected or adversarial
+- 🎯 **AI alignment:** how to evaluate whether a model's behaviour matches what people intended
+- 🤖 **Autonomous AI agents:** how to verify systems that plan, use tools and act over many steps
+
+## Certifications
+
+- **Claude Code in Action**, Anthropic Academy ([verify](https://verify.skilljar.com/c/29z7xopwpqfz))
+- **Develop AI-Powered Prototypes in Google AI Studio**, Google Cloud skill badge
+
+---
+
+<p align="center"><b>AI suggests. Engineers verify.</b><br><a href="https://github.com/tahreemfatimaTF?tab=repositories">Explore all repositories</a></p>
