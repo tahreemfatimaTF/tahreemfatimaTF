@@ -82,7 +82,7 @@ Detects weakened test suites and potential reward hacking in AI-assisted softwar
 
 ### [🤖 DriftShrink AI – Autonomous Agent Goal Drift](https://github.com/tahreemfatimaTF/DriftShrink-AI)
 
-Investigates autonomous AI agent goal drift using local LLM experiments and delta debugging. Executed 61 agent episodes and 222 model calls, achieving a median 63% context reduction during trigger minimization. Preliminary research prototype with incomplete reproducibility validation.
+Investigates autonomous AI agent goal drift using local LLM experiments and delta debugging. Executed 61 agent episodes and 222 model calls. Reduced trigger context by 59% and 67% in the two scenarios that exhibited goal drift. Preliminary research prototype with incomplete reproducibility validation.
 
 `Python` `Ollama` `Gemma 3` `AI Safety` `AI Alignment` `Delta Debugging`
 
