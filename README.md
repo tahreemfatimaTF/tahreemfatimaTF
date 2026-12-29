@@ -88,6 +88,17 @@ Investigates autonomous AI agent goal drift using local LLM experiments and delt
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [ProxyTrap AI – Reinforcement Learning & Goal Misgeneralization](https://github.com/tahreemfatimaTF/ProxyTrap-AI)
+
+Investigates whether reinforcement learning agents learn their intended goals or misleading proxy signals. Trained 450 Q-learning agents in a synthetic grid environment. In one experimental condition, goal success dropped from 99% to 22% after relocating the proxy. Includes an interactive dashboard, competence filtering and statistical evaluation. Ensemble disagreement was not a reliable failure predictor.
+
+`Python` `Reinforcement Learning` `Q-Learning` `AI Safety` `GitHub Actions`
+
+</td>
+</tr>
 </table>
 
 ## Technical stack
