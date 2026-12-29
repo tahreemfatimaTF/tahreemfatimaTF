@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **🔒 Repository Access Notice:** Selected repositories are currently private as part of an ongoing security and compliance review.
+
 <p align="center">
   <img src="./header.svg" width="100%" alt="Tahreem Fatima, Senior Test Engineer: AI-powered testing, LLMs, AI agents and intelligent automation">
 </p>
