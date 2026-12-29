@@ -68,6 +68,17 @@ Checks a website every five minutes and sends an email alert when it is down or 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🛡️ SuiteGuard AI – AI Agent Safety Testing](https://github.com/tahreemfatimaTF/SuiteGuard-AI)
+
+Detects weakened test suites and potential reward hacking in AI-assisted software development using AST analysis and mutation testing. Achieved a 94.1% F1 score across 39 benchmark scenarios.
+
+`Python` `AI Safety` `AST Analysis` `Mutation Testing` `GitHub Actions`
+
+</td>
+</tr>
 </table>
 
 ## Technical stack
