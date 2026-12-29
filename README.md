@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **🔒 Repository Access Notice:** Selected repositories are currently private as part of an ongoing security and compliance review.
+> **🔒 Repository Access Notice:** Two repositories are temporarily private while I complete routine privacy cleanup. All other featured projects remain publicly accessible.
 
 <p align="center">
   <img src="./header.svg" width="100%" alt="Tahreem Fatima, Senior Test Engineer: AI-powered testing, LLMs, AI agents and intelligent automation">
