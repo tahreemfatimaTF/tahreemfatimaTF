@@ -101,6 +101,15 @@ Investigates whether reinforcement learning agents learn their intended goals or
 `Python` `Reinforcement Learning` `Q-Learning` `AI Safety` `GitHub Actions`
 
 </td>
+<td width="50%" valign="top">
+
+### [🧪 Req2Test AI – AI-Powered Test Case Generation](https://github.com/tahreemfatimaTF/Req2Test-AI)
+
+Generates structured test cases from software requirements using local LLM inference, with requirements traceability, ambiguity detection, output validation and CSV/JSON exports. AI-generated test cases require human review.
+
+`Python` `Ollama` `Gemma 3` `AI` `Quality Assurance` `GitHub Actions`
+
+</td>
 </tr>
 </table>
 
