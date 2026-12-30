@@ -111,6 +111,25 @@ Generates structured test cases from software requirements using local LLM infer
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🔌 API ContractGuard AI](https://github.com/tahreemfatimaTF/API-ContractGuard-AI)
+
+AI-assisted API compatibility and regression risk analysis tool that compares OpenAPI specifications, detects breaking changes and generates regression testing recommendations using local AI.
+
+**Verified results:**
+
+- 10/10 expected changes detected on a synthetic sample
+- 4 breaking changes identified
+- 6 findings explained by AI in 55.6 seconds
+- 30/30 automated tests passed
+- 4/4 GitHub Actions jobs passed
+
+`Python` `OpenAPI` `Ollama` `Gemma 3` `Regression Testing` `GitHub Actions`
+
+</td>
+</tr>
 </table>
 
 ## Technical stack
