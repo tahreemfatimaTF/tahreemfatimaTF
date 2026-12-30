@@ -129,6 +129,22 @@ AI-assisted API compatibility and regression risk analysis tool that compares Op
 `Python` `OpenAPI` `Ollama` `Gemma 3` `Regression Testing` `GitHub Actions`
 
 </td>
+<td width="50%" valign="top">
+
+### [🐞 DefectAssist AI](https://github.com/tahreemfatimaTF/DefectAssist-AI)
+
+AI-powered defect reporting assistant that transforms unstructured QA notes into structured bug reports, identifies missing information and suggests severity and priority for human review.
+
+**Verified results:**
+
+- 15/17 field checks passed on three synthetic scenarios used for tuning
+- 6/6 field checks passed on one untuned synthetic scenario
+- 22/22 automated tests passed
+- 4/4 GitHub Actions jobs passed
+
+`Python` `Ollama` `Gemma 3` `Defect Reporting` `Quality Assurance` `GitHub Actions`
+
+</td>
 </tr>
 </table>
 
