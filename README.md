@@ -146,6 +146,23 @@ AI-powered defect reporting assistant that transforms unstructured QA notes into
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🔍 RAG-Powered AI Duplicate Bug Detector](https://github.com/tahreemfatimaTF/RAG-Powered-AI-Duplicate-Bug-Detector)
+
+Retrieves similar bugs from an existing bug database, then uses a local LLM to suggest which are duplicates and explain why. A person confirms each result.
+
+**Verified results:**
+
+- 16/16 synthetic labeled cases correct in one run, compared with 12/16 using search alone
+- 26.75 seconds average per bug on a CPU-only PC
+- 18/18 automated tests passed
+
+`Python` `RAG` `Ollama` `Gemma 3` `Streamlit` `scikit-learn`
+
+</td>
+</tr>
 </table>
 
 ## Technical stack
