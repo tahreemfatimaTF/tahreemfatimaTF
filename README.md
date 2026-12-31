@@ -178,6 +178,24 @@ Two-agent tool that extracts release facts from unstructured QA reports using a 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🧩 MCP AI Test Failure Investigator](https://github.com/tahreemfatimaTF/MCP-AI-Test-Failure-Investigator)
+
+Retrieves test failure logs and troubleshooting articles through the Model Context Protocol (MCP), then uses a local LLM to suggest likely causes and fixes with cited evidence. Suggestions require human review.
+
+**Verified results:**
+
+- Two live runs on synthetic failures completed in 28.0 and 34.6 seconds
+- All cited evidence in both runs matched the retrieved sources
+- 10/10 automated tests passed
+- GitHub Actions passing
+
+`Python` `MCP` `Ollama` `Gemma 3` `Test Automation` `Streamlit`
+
+</td>
+</tr>
 </table>
 
 ## Technical stack
