@@ -229,6 +229,22 @@ Selects existing regression tests for a code change using retrieval, then two lo
 `Python` `RAG` `Regression Testing` `Ollama` `Gemma 3` `Streamlit`
 
 </td>
+<td width="50%" valign="top">
+
+### [🗄️ AI Data Migration Validation Auditor](https://github.com/tahreemfatimaTF/AI-Data-Migration-Validation-Auditor)
+
+Uses a local LLM to turn informal migration notes into field mappings, then checks source and target records with deterministic code. AI risk explanations are advisory and require human review.
+
+**Verified results:**
+
+- 7/7 seeded defects found and no false alarms on two small synthetic scenarios
+- 8/8 field mappings extracted correctly by AI in each scenario, after tuning on earlier versions
+- 17/17 automated tests passed
+- GitHub Actions passing
+
+`Python` `Data Migration` `Data Quality` `Ollama` `Gemma 3` `Streamlit`
+
+</td>
 </tr>
 </table>
 
