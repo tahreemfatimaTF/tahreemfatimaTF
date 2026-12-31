@@ -265,6 +265,24 @@ Audits English to Urdu software translation files. Fixed rules verify keys, plac
 `Python` `Localization Testing` `i18n` `RAG` `Ollama` `Gemma 3`
 
 </td>
+<td width="50%" valign="top">
+
+### [♿ MCP AI Accessibility Triage Assistant](https://github.com/tahreemfatimaTF/MCP-AI-Accessibility-Triage-Assistant)
+
+Retrieves existing accessibility findings and remediation guidance through MCP, then uses a local LLM to suggest priorities and fixes for human review.
+
+**Verified results:**
+
+- 6/6 synthetic findings triaged with matching evidence and guidance in one live run
+- No invented findings, including on a report with no issues
+- 15/15 automated tests passed
+- GitHub Actions passing
+
+**Note:** This tool does not scan websites or certify WCAG compliance, and priorities were not scored for correctness.
+
+`Python` `Accessibility` `MCP` `RAG` `Ollama` `Gemma 3`
+
+</td>
 </tr>
 </table>
 
