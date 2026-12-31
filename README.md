@@ -246,6 +246,26 @@ Uses a local LLM to turn informal migration notes into field mappings, then chec
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🌐 AI Localization Translation QA Auditor](https://github.com/tahreemfatimaTF/AI-Localization-Translation-QA-Auditor)
+
+Audits English to Urdu software translation files. Fixed rules verify keys, placeholders and formatting, while a local LLM adds advisory findings on terminology and meaning for human review.
+
+**Verified results:**
+
+- Rules found 7/7 seeded defects with no false alarms on two small synthetic files
+- AI review found 3/5 seeded language defects, with 6 false alarms across both files
+- 31/31 automated tests passed
+- GitHub Actions passing
+
+**Note:** The Urdu translations have not been independently human-validated.
+
+`Python` `Localization Testing` `i18n` `RAG` `Ollama` `Gemma 3`
+
+</td>
+</tr>
 </table>
 
 ## Technical stack
