@@ -162,6 +162,21 @@ Retrieves similar bugs from an existing bug database, then uses a local LLM to s
 `Python` `RAG` `Ollama` `Gemma 3` `Streamlit` `scikit-learn`
 
 </td>
+<td width="50%" valign="top">
+
+### [🚦 AI Release Readiness Auditor](https://github.com/tahreemfatimaTF/AI-Release-Readiness-Auditor)
+
+Two-agent tool that extracts release facts from unstructured QA reports using a local LLM, then checks them against a configurable checklist to flag risks and missing evidence. A person makes the release decision.
+
+**Verified results:**
+
+- 24/24 checks passed in one live run on three synthetic samples, which were also used for tuning
+- 16/16 automated tests passed
+- GitHub Actions passing
+
+`Python` `AI Agents` `Ollama` `Gemma 3` `Streamlit` `GitHub Actions`
+
+</td>
 </tr>
 </table>
 
