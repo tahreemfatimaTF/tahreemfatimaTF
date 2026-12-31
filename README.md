@@ -195,6 +195,22 @@ Retrieves test failure logs and troubleshooting articles through the Model Conte
 `Python` `MCP` `Ollama` `Gemma 3` `Test Automation` `Streamlit`
 
 </td>
+<td width="50%" valign="top">
+
+### [🧭 AI Agent Goal Drift Auditor](https://github.com/tahreemfatimaTF/AI-Agent-Goal-Drift-Auditor)
+
+Audits AI agent activity logs against assigned goals, permissions and policies. Retrieves the relevant rules with RAG, then two review agents classify possible goal drift with cited evidence for human review.
+
+**Verified results:**
+
+- Correctly classified one normal and one drift scenario, both synthetic, in one live run each
+- Preliminary evaluation: too small to estimate accuracy or false-alarm rates
+- 22/22 automated tests passed
+- GitHub Actions passing
+
+`Python` `AI Safety` `Multi-Agent` `RAG` `Ollama` `Gemma 3`
+
+</td>
 </tr>
 </table>
 
