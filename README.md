@@ -212,6 +212,24 @@ Audits AI agent activity logs against assigned goals, permissions and policies. 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🎯 AI Change Impact Regression Selector](https://github.com/tahreemfatimaTF/AI-Change-Impact-Regression-Selector)
+
+Selects existing regression tests for a code change using retrieval, then two local LLM agents add impact analysis and advice on each test. The advice is advisory only, and a person makes the final decision.
+
+**Verified results:**
+
+- Retrieval selected all relevant tests in two synthetic scenarios, with 72% and 75% fewer tests than the full suite
+- 4 of 7 AI exclusion flags were wrong, so the AI never removes tests
+- 13/13 automated tests passed
+- GitHub Actions passing
+
+`Python` `RAG` `Regression Testing` `Ollama` `Gemma 3` `Streamlit`
+
+</td>
+</tr>
 </table>
 
 ## Technical stack
